@@ -17,6 +17,10 @@ I like building the parts around a model as much as the model itself: data inges
 
 These repositories include individual and collaborative work. I distinguish the overall system from my own contributions, especially where work is still in review. [Moroccan Darija OCR](https://github.com/Aubnsh22/MoroccanDarijaOCR) is another team experiment; my public contribution there is its engineering documentation.
 
+## IoT and cloud work
+
+I built the [monitoring dashboard](https://github.com/Aubnsh22/Iot-Front) for an [IoT light-control prototype with Saad](https://github.com/saadas09/IOT-LED-CONTROL). The dashboard polls an Azure Function for light and LED state, supports manual ON/OFF requests, and charts recent readings. The backend and sensor simulation are team work; the checked-in code demonstrates a cloud-connected prototype, not verified physical LED actuation or production reliability.
+
 ## Working stack
 
 Python, TypeScript, Java, PHP, SQL · FastAPI, Next.js, Laravel · PostgreSQL, MySQL, Prisma · Airflow, Docker, GitHub Actions · OpenCV, PyTorch, LLM APIs
