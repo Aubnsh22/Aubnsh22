@@ -1,7 +1,7 @@
 # Ayoub Nassih
 
 <p align="center">
-  <img src="./Beyond%20the%20Obvious_%20Cosmic%20Sketchmaker.png" width="100%" alt="Beyond the Obvious">
+  <img src="./Beyond%20the%20Obvious_%20Crescent%20Night.png" width="100%" alt="Beyond the Obvious">
 </p>
 
 <br>
